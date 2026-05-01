@@ -1,16 +1,28 @@
-## Hi there 👋
+💫 About Me:
+I’m currently a student of Computer Science at COMSATS University Islamabad, Wah Campus
+I’m working with C++ and Python.
+I also have knowledge and previously worked with Java.
+I’m a Student, who is learning continuously
 
-<!--
-**brokenbeast635/brokenbeast635** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌐 Socials:
+Bluesky [Behance](https://behance.net/Hassam Ali mirza) [Facebook](https://facebook.com/Hassam Ali) Instagram LinkedIn Reddit YouTube [Mastodon](https://mastodon.social/@Hassam Ali Mirza) email
 
-Here are some ideas to get you started:
+💻 Tech Stack:
+C++ HTML5 Python Java JavaScript CSS3 Google Cloud Oracle Azure NumPy Pandas Apache Apache Maven GitHub Git Notion Meta CMake Cisco
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📊 GitHub Stats:
+
+
+
+
+
+
+🏆 GitHub Trophies
+
+
+✍️ Random Dev Quote
+
+
+🔝 Top Contributed Repo
+
+
